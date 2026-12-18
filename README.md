@@ -1,5 +1,16 @@
 # Kai Anime Studio
 
+## Renji V11 · Kageha em Kiri
+
+Quadro estático aprovado do Renji em Kiri, com a Kageha parcialmente desembainhada. O rosto e o cabelo vêm do desenho aprovado. As mãos, a lâmina exposta e os materiais de cenário formam a prova visual desta versão.
+
+![Prévia de Kageha em Kiri](Exportacoes/Character%20Master%20V11/Renji%20V11%20-%20Previa.jpg)
+
+- [Render 4K original](Exportacoes/Character%20Master%20V11/Renji%20V11%20-%20Kageha%20em%20Kiri.png)
+- [Projeto Blender V11](Projetos/Character%20Master%20V11/Renji%20V11%20-%20Kageha%20em%20Kiri.blend)
+
+Render local em Blender EEVEE a 3840 × 2160, com 256 amostras e PNG de 16 bits. A aprovação do quadro está registrada no livro de continuidade dentro do projeto.
+
 ## Renji V10 · Direção visual de Kiri
 
 Três quadros estáticos da praça oficial do piloto. A luz fria da cidade contrasta com a saída âmbar do metrô. O desenho aprovado do Renji aparece em pose neutra.
